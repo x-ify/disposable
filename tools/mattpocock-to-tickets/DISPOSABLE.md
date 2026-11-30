@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/mattpocock/skills
 source_path: skills/engineering/to-tickets
-source_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+source_commit: 255351f0a1d3a3a1b6fcf87200c1110f5e8c5777
 license: MIT
 maintainers: x-ify
 added: 2026-11-17
