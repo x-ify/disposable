@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/heygen-com/hyperframes
 source_path: skills/hyperframes-registry
-source_commit: 426cdc0d006ffb7f601c8917eeb7b180ec9e3f90
+source_commit: cbeb8ba7d9dc60f9b1ce22ce95e1a40da730d79e
 license: Apache-2.0
 maintainers: x-ify
 added: 2026-11-17
