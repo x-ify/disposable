@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/mattpocock/skills
 source_path: skills/productivity/grilling
-source_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+source_commit: 3e16bfae7f8810fc16e49adce5e7fe0773c79762
 license: MIT
 maintainers: x-ify
 added: 2026-11-17
