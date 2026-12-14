@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/microsoft/azure-skills
 source_path: skills/azure-prepare
-source_commit: 65922d293cba61a40d5edf61a9eb4b6b0e799788
+source_commit: 6ba8673946c3571c5b0dcf51fe0422cc26d2ada6
 license: MIT
 maintainers: x-ify
 added: 2026-11-17

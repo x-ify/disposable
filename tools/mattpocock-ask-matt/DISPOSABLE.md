@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/mattpocock/skills
 source_path: skills/engineering/ask-matt
-source_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+source_commit: dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf
 license: MIT
 maintainers: x-ify
 added: 2026-11-17
