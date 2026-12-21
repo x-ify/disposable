@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/microsoft/azure-skills
 source_path: skills/azure-ai
-source_commit: 7847020998043c6231929b364c35393b7cdab270
+source_commit: c41c3addb1be8594bdc092ec192dfbafcfa67994
 license: MIT
 maintainers: x-ify
 added: 2026-11-17

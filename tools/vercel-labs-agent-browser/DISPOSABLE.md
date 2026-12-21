@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/vercel-labs/agent-browser
 source_path: skills/agent-browser
-source_commit: b06e2533ba9b3823b8a96c859d455cb55f4d7893
+source_commit: 04a1760c08d130cb8d2da1073d1f9cb5a7b6503d
 license: Apache-2.0
 maintainers: x-ify
 added: 2026-11-17

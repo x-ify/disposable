@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/mattpocock/skills
 source_path: skills/engineering/domain-modeling
-source_commit: 255351f0a1d3a3a1b6fcf87200c1110f5e8c5777
+source_commit: 6634aff3416b6cd9cc6ac825ab68349096ff35eb
 license: MIT
 maintainers: x-ify
 added: 2026-11-17
