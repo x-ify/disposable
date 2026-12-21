@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/mattpocock/skills
 source_path: skills/engineering/tdd
-source_commit: 5863806dd4e15c63174bee4e7515a4256792ecfa
+source_commit: 6634aff3416b6cd9cc6ac825ab68349096ff35eb
 license: MIT
 maintainers: x-ify
 added: 2026-11-17
