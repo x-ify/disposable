@@ -2,7 +2,7 @@
 type: skill
 source: https://github.com/vercel-labs/skills
 source_path: skills/find-skills
-source_commit: 57217cf86ba38148a57af9e90d14a4c049558330
+source_commit: cf40f6eb937e8ec9212250622e95d59b276f6802
 license: MIT
 maintainers: x-ify
 added: 2026-11-17
