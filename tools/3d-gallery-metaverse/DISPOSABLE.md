@@ -11,7 +11,6 @@ author: khw1031
 added: 2026-11-18
 cost: 쓰는 도구(Blender·three.js·vgpu·ffmpeg)는 무료다. 공개 운영은 Cloudflare Workers 무료 요금제(요청당 CPU 10ms, 계정 전체 하루 10만 요청) 안에서 시작했다. 예시의 창 밖 우주 영상은 Google Flow 약 20크레딧, 배경 음악은 Suno 유료 요금제로 만들었다(둘 다 선택).
 tags: threejs, webgpu, wgsl, vgpu, blender, lightmap, metaverse, walkable-world, 3d-gallery, cloudflare, durable-objects
-live: https://gallery.xify.kr
 ---
 
 ## Result
@@ -35,7 +34,7 @@ live: https://gallery.xify.kr
 
 1. 이 레시피 전문을 읽은 뒤 「다시 만들기」를 자기 코딩 에이전트에 준다.
 2. 「다시 만들기」 0의 요구사항 여섯 가지를 정해 함께 준다. 정하지 못한 것은 에이전트가 먼저 묻게 한다.
-3. 1~10을 순서대로 만들고, 단계마다 「확인」을 통과한 뒤 다음 단계로 간다. 예시 완성본은 https://gallery.xify.kr 에서 걸어 볼 수 있다.
+3. 1~10을 순서대로 만들고, 단계마다 「확인」을 통과한 뒤 다음 단계로 간다.
 
 ## Rebuild
 
