@@ -9,7 +9,6 @@ license: CC0-1.0
 maintainers: khw1031
 author: 이상한 AI 스쿨
 added: 2026-11-19
-live: https://studio.xify.kr/wish/
 tags: ascii, canvas, christmas, wish-tree, glow
 art: draw
 ---
@@ -20,7 +19,7 @@ art: draw
 
 공유 링크를 열면 해당 소원이 즉시 반짝이고, “내 소원도 입력하러 가기”를 누르면 입력 화면으로 넘어간다.
 
-실제 사용 예시는 위 live 주소에서 볼 수 있다. 이 폴더는 트리 제작 지침만 제공하는 레시피이며 실행 프로그램·글꼴·브랜드 에셋은 포함하지 않는다.
+이 폴더는 트리 제작 지침만 제공하는 레시피이며 실행 프로그램·글꼴·브랜드 에셋은 포함하지 않는다.
 
 ## Before you start
 
